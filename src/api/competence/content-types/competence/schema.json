@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "competences",
+  "info": {
+    "singularName": "competence",
+    "pluralName": "competences",
+    "displayName": "Compétences"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nom": {
+      "type": "string"
+    },
+    "niveau": {
+      "type": "enumeration",
+      "enum": [
+        "faible",
+        "moyen",
+        "fort",
+        "maitrise totale",
+        "avatar de l'air"
+      ]
+    },
+    "categorie": {
+      "type": "enumeration",
+      "enum": [
+        "frontend",
+        "backend",
+        "ops",
+        "securité",
+        "soft skill"
+      ]
+    }
+  }
+}
